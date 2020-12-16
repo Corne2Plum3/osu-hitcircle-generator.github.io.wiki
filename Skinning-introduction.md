@@ -1,4 +1,4 @@
-# Introduction of skinning
+# Skinning introduction
 ## What is a skin?
 
 A skin is a feature of osu! who allows to custom all of the game. It enables players to derive from the original skinning elements to create their own! Skins can vary from being for-fun, themed, PRO, or be nigh impossible to play with.

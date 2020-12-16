@@ -1,4 +1,4 @@
-# The hitrcircle
+# The hitcircle
 
 Where you can edit the hitcircle.
 

@@ -1,1 +1,3 @@
 Welcome to the osu-hitcircle-generator.github.io wiki!
+
+It's currently in work-in-progress, and he doesn't have image too...

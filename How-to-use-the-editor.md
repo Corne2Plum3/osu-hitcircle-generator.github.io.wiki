@@ -14,6 +14,7 @@ In this page there is a short presentation of all elements of the editor and the
 7. **Reset button**: Reset the editor.
 
 ![Image of the editor 2](https://github.com/Corne2Plum3/osu-hitcircle-generator.github.io/blob/main/img/help/editor_parts_2.PNG)
+
 8. **skin.ini**: Displays the content of the skin.ini file.
 9. **Export settings & button**: Configure and export your skin.
 

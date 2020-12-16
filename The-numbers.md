@@ -18,7 +18,9 @@ This is here you can modify the vertical position of the numbers, and the distan
 
 * **Monospaced font**: if this option is checked, all numbers will have the same width. Do nothing with programming and monospace font, and with some fonts where digits have the same width (like `Arial` or `Varela Round` for example).
 * **Font spacing**: define the spacing between 2 numbers. 0 is the default spacing. If you set a positive value, the numers will be more spaced, but you an also put a negative numbers, and numbers will be closer, and can be in contact if you put a too low value.
+
 ![Font spacing examples](https://github.com/Corne2Plum3/osu-hitcircle-generator.github.io/blob/main/img/help/font_spacing.png)
+
 * **Vertical adjust**: because each font have different Y alignements, so you can change the vertical position of the font. `0` is the default position. More the vertical adjust value is high, more the numers will be closer of the top border.
 
 ### Font color

@@ -1,4 +1,4 @@
-# Preview
+# The preview
 The preview shows you what your circle looks like in the game (colored part + overlay + number). You can set the background, the color and the number displayed.
 
 ## Display settings

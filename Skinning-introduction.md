@@ -3,7 +3,8 @@
 
 A skin is a feature of osu! who allows to custom all of the game. It enables players to derive from the original skinning elements to create their own! Skins can vary from being for-fun, themed, PRO, or be nigh impossible to play with.
 
-_(images of some skins (with the default))_
+![Example of the default skin and a custom skin called - Night03 -](https://github.com/Corne2Plum3/osu-hitcircle-generator.github.io/blob/main/img/help/skins_examples.png)
+_This is the song selection but with 2 differents skins: at the left, the default skin, and at the right, a custom skin called [- Night03 -](https://osu.ppy.sh/community/forums/topics/1111597)._
 
 ## Skinning introduction
 

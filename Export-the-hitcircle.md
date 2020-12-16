@@ -12,6 +12,8 @@ All elements are exported in their standard version and their `@2x` version, use
 ## Export settings
 
 * **Export skin.ini**: if this option is checked, the editor will generate and add the skin.ini file into the ZIP with all lines you can see in the editor.
+
+> Note: if you export with the skin.ini, you can paste the generated folder into the `Skins` folder of your osu! game: you have already a playable skin! But only hitcircle are customized...
     
 * **Circles are slider end**: By default, the end of sliders have the same appearance than the hitcircle circle (even if sliders end have a different appearance than hitcircles). The editor will by default delete this circle by adding a transparent file called `sliderendcircle.png` to remove it, except if you check this option.
 
